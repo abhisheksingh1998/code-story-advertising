@@ -3,30 +3,19 @@
 import Link from "next/link";
 import { motion } from "motion/react";
 import { ArrowDownRight, Play } from "lucide-react";
+import HeroVideo from "@/components/home/HeroVideo";
 import DecorativeBackdrop from "@/components/ui/DecorativeBackdrop";
 import { siteConfig } from "@/data/site";
 
 export default function Hero() {
   return (
-    <section className="relative min-h-[100svh] flex items-end overflow-hidden">
+    <section className="relative min-h-[100svh] flex items-end overflow-hidden bg-black">
       <div className="absolute inset-0 z-0">
-        <video
-          className="h-full w-full object-cover scale-105"
-          autoPlay
-          muted
-          loop
-          playsInline
-          poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080'%3E%3Crect fill='%23050505' width='1920' height='1080'/%3E%3C/svg%3E"
-        >
-          <source
-            src="https://cdn.coverr.co/videos/coverr-editing-a-video-on-a-laptop-5630/1080p.mp4"
-            type="video/mp4"
-          />
-        </video>
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-background/40" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(176,16,32,0.35),transparent_50%)]" />
-        <div className="absolute inset-0 grid-overlay opacity-40" />
-        <DecorativeBackdrop intensity="subtle" className="opacity-70" />
+        <HeroVideo />
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/75 to-background/35" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(176,16,32,0.32),transparent_50%)]" />
+        <div className="absolute inset-0 grid-overlay opacity-35" />
+        <DecorativeBackdrop intensity="subtle" className="opacity-60" />
       </div>
 
       <div className="relative z-10 container-site w-full px-5 md:px-8 pb-16 md:pb-24 pt-32">
