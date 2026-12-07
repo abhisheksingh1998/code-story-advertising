@@ -2,12 +2,14 @@
 
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import DecorativeBackdrop from "@/components/ui/DecorativeBackdrop";
 import { Parallax, Reveal, SectionHeading } from "@/components/ui/Reveal";
 
 export default function AboutSnippet() {
   return (
     <section className="section-pad relative overflow-hidden">
-      <div className="container-site grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+      <DecorativeBackdrop intensity="medium" />
+      <div className="container-site relative z-10 grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
         <div>
           <SectionHeading
             eyebrow="About Us"

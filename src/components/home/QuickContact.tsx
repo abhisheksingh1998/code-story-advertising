@@ -2,6 +2,7 @@
 
 import { MessageCircle, Phone } from "lucide-react";
 import LeadForm from "@/components/forms/LeadForm";
+import DecorativeBackdrop from "@/components/ui/DecorativeBackdrop";
 import { siteConfig } from "@/data/site";
 import { Reveal, SectionHeading } from "@/components/ui/Reveal";
 
@@ -10,7 +11,8 @@ export default function QuickContact() {
     <section className="section-pad relative overflow-hidden">
       <div className="absolute inset-0 blood-gradient opacity-80" />
       <div className="absolute inset-0 grid-overlay opacity-30" />
-      <div className="container-site relative grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+      <DecorativeBackdrop intensity="subtle" />
+      <div className="container-site relative z-10 grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
         <div>
           <SectionHeading
             eyebrow="Contact"

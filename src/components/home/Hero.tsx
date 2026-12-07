@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { motion } from "motion/react";
 import { ArrowDownRight, Play } from "lucide-react";
+import DecorativeBackdrop from "@/components/ui/DecorativeBackdrop";
 import { siteConfig } from "@/data/site";
 
 export default function Hero() {
@@ -25,6 +26,7 @@ export default function Hero() {
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-background/40" />
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(176,16,32,0.35),transparent_50%)]" />
         <div className="absolute inset-0 grid-overlay opacity-40" />
+        <DecorativeBackdrop intensity="subtle" className="opacity-70" />
       </div>
 
       <div className="relative z-10 container-site w-full px-5 md:px-8 pb-16 md:pb-24 pt-32">

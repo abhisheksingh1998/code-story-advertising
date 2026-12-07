@@ -195,3 +195,44 @@ h4 {
   background: var(--blood-bright);
   animation: pulse-line 2.4s ease-in-out infinite;
 }
+
+@keyframes deco-float-a {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(12px, -18px, 0);
+  }
+}
+
+@keyframes deco-float-b {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(-16px, 14px, 0);
+  }
+}
+
+.deco-float-a {
+  animation: deco-float-a 11s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.deco-float-b {
+  animation: deco-float-b 14s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .deco-float-a,
+  .deco-float-b,
+  .marquee-track,
+  .accent-line {
+    animation: none !important;
+  }
+}
